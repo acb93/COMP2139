@@ -1,8 +1,8 @@
-using COMP2139_ICE.Data;
-using COMP2139_ICE.Models;
+using COMP2139.Data;
+using COMP2139.Models;
 using Microsoft.AspNetCore.Mvc;
 
-namespace COMP2139_ICE.Controllers;
+namespace COMP2139.Controllers;
 
 public class ProjectController : Controller
 {

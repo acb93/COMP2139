@@ -1,4 +1,4 @@
-using COMP2139_ICE.Data;
+using COMP2139.Data;
 using Microsoft.EntityFrameworkCore;
 
 var builder = WebApplication.CreateBuilder(args);

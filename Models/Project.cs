@@ -1,6 +1,6 @@
 using System.ComponentModel.DataAnnotations;
 
-namespace COMP2139_ICE.Models;
+namespace COMP2139.Models;
 
 public class Project
 {

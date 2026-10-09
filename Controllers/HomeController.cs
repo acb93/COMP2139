@@ -1,6 +1,6 @@
 using Microsoft.AspNetCore.Mvc;
 
-namespace COMP2139_ICE.Controllers;
+namespace COMP2139.Controllers;
 
 public class HomeController : Controller
 {

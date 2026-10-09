@@ -1,4 +1,4 @@
-# COMP2139 ICE
+# COMP2139
 
 ASP.NET Core MVC project for Labs 1–4.
 
@@ -14,7 +14,7 @@ ASP.NET Core MVC project for Labs 1–4.
 
 You'll need .NET 9 and PostgreSQL installed.
 
-1. Open `COMP2139_ICE.sln` in Rider or another .NET IDE.
+1. Open `COMP2139.sln` in Rider or another .NET IDE.
 2. Create a PostgreSQL database called `ProjectManagementDB`.
 3. Open a terminal in the project folder and run:
 

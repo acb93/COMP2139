@@ -1,7 +1,7 @@
-using COMP2139_ICE.Models;
+using COMP2139.Models;
 using Microsoft.EntityFrameworkCore;
 
-namespace COMP2139_ICE.Data;
+namespace COMP2139.Data;
 
 public class ApplicationDbContext : DbContext
 {
