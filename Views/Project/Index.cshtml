@@ -2,8 +2,11 @@
 @{
     ViewData["Title"] = "Projects";
 }
-<h1>Projects</h1>
-<div class="toolbar">
+<div class="page-heading">
+    <div>
+        <p class="eyebrow">Project tracking</p>
+        <h1>Projects</h1>
+    </div>
     <a class="btn btn-primary" asp-action="Create">Create New Project</a>
 </div>
 @if (Model.Any())
@@ -35,5 +38,5 @@
 }
 else
 {
-    <p class="empty">No projects available.</p>
+    <p class="empty"><i class="fa-regular fa-folder-open" aria-hidden="true"></i>No projects available.</p>
 }
