@@ -1,0 +1,21 @@
+# Build output
+bin/
+obj/
+# Rider and Visual Studio
+.idea/
+.vs/
+*.user
+*.suo
+# OS
+.DS_Store
+Thumbs.db
+# Local passwords and other secrets
+*.pfx
+*.key
+appsettings.Local.json
+.env
+# Temporary artifacts
+*.log
+
+# Local development-only overrides (keep passwords out of Git)
+appsettings.Development.json
